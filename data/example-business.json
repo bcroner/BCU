@@ -1,0 +1,9 @@
+{
+ "note": "Invented example, not a real business.",
+ "ownership": 0.60, "registered": true, "licenses_checked": true, "own_bank_account": true, "books_checked_by_outsider": true, "taxes_set_aside": true,
+ "months": [
+  {"sales": {"cust-a": 600, "cust-b": 400, "cust-c": 300}, "related_sales": 200, "costs": 520},
+  {"sales": {"cust-a": 600, "cust-b": 500, "cust-d": 350}, "related_sales": 0, "costs": 600},
+  {"sales": {"cust-a": 500, "cust-c": 450, "cust-e": 400}, "related_sales": 0, "costs": 560}
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "note": "The $10.0K level: one room, one teacher, ten founders, 24 weeks. Every price is an allowance, not a quote.",
+ "ceiling_usd": 10000, "monthly_fraction": 0.3333333, "sales_tax": 0.08, "learners": 10, "weeks": 24,
+ "goods": [
+  ["5 refurbished laptops to lend", 1500], ["Large screen and cable", 450], ["Tables and 11 chairs", 1050],
+  ["Whiteboards and markers", 200], ["Printer and paper", 250], ["Router and power strips", 150],
+  ["Books, 10 sets", 600], ["First-aid kit, extinguisher, signs", 120], ["Tablet for card payments", 300]
+ ],
+ "fees": [["First business filings, $100 per founder", 1000], ["Launch fund, $250 per founder", 2500], ["Exemption check with the state (BPPE)", 250], ["Attorney review of the enrollment form", 900], ["Insurance deposit", 300]],
+ "monthly": {"Room, two evenings a week": 450, "Teacher": 0, "Liability insurance": 90, "AI accounts, 10 at $20": 200, "Internet and phone": 80, "Supplies and snacks": 120, "Laptop and furniture reserve": 125},
+ "teacher": {"hours_week": 10, "usd_hour": 45, "payroll": 1.10},
+ "price_per_founder": 2400, "exempt_limit": 2500
+}

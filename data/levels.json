@@ -1,0 +1,12 @@
+{
+ "note": "Five price levels, each 100 times the last. Build costs are planning assumptions.",
+ "levels": [
+  {"usd": 10000, "name": "One room", "is": "Ten founders, one teacher, 24 weeks"},
+  {"usd": 1000000, "name": "Schoolhouse", "is": "Preschool to grade 5 in a leased building, plus evening founders' classes"},
+  {"usd": 100000000, "name": "Campus", "is": "Daycare to bachelor's on one site"},
+  {"usd": 10000000000, "name": "University", "is": "Regional campuses, graduate schools, laboratories, professional doctorates"},
+  {"usd": 1000000000000, "name": "National system", "is": "A campus within reach of most families"}
+ ],
+ "schoolhouse": {"learners": {"preschool": 30, "k2": 36, "g35": 24}, "sqft_each": 90, "fitout_usd_sqft": 60, "furnish_usd_each": 1000, "licenses_and_design": 60000, "operating_reserve_months": 3},
+ "campus": {"sqft_each": 120, "build_usd_sqft": 600, "furnish_usd_each": 6000, "land_and_reserve_share": 0.25}
+}

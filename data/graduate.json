@@ -1,0 +1,26 @@
+{
+ "master": {"courses": 10, "terms": 3,
+  "shared": ["Research methods", "Registering and repeating studies", "AI in research, with every step recorded", "Teaching practice"],
+  "field": {
+   "NPH": ["Precision laboratory", "The model and its rivals", "Stellar and bond data"],
+   "NCH": ["Chronistry engines", "Advanced analysis", "Folding and search"],
+   "NMA": ["Proof seminar", "Complexity", "Integer computation"],
+   "AIE": ["Verified systems", "Advanced robotics", "Design for manufacture"],
+   "ENT": ["Buying and merging firms", "Capital", "Leading 50 people"],
+   "POL": ["Comparative institutions", "Law and courts", "Policy evaluation"],
+   "ECO": ["Causal methods", "Money", "Industry study"],
+   "PHI": ["Advanced logic", "Science and knowledge", "Ethics in practice"],
+   "HIS": ["Archives", "Quantitative history", "Historiography"]},
+  "thesis": ["Thesis: question", "Thesis: work", "Thesis: public defense"]},
+ "phd": {"years_after_master": 3, "gates": [
+   ["Month 9", "Qualifying exam: a written and spoken exam set by two examiners, one from outside BCU"],
+   ["Month 12", "Registered plan: question, method and pass mark filed publicly before the data"],
+   ["Month 24", "A result published with data and code, whether it worked or failed"],
+   ["Month 36", "Public defense. An outside team must have repeated at least one key result"]]},
+ "professional": [
+  {"id": "MD", "name": "Doctor of Medicine", "years": 4, "plan": ["Body, disease and drugs, by case", "Skills with simulated patients, then clinics", "Hospital rotations", "Chosen field and residency entry"], "opens_when": "A medical accreditor and the state approve it, and a teaching hospital signs on"},
+  {"id": "JD", "name": "Doctor of Law", "years": 3, "plan": ["Contracts, property, torts, crime, procedure", "Constitution, evidence, business; first clinic", "Full-time clinic and bar preparation"], "opens_when": "The bar of the state accepts the school's graduates"},
+  {"id": "DEng", "name": "Doctor of Engineering", "years": 3, "plan": ["Advanced design and codes", "Built project with a paying client", "Second project, tested by an outside lab"], "opens_when": "BCU holds accreditation covering doctorates"},
+  {"id": "DEnt", "name": "Doctor of Enterprise", "years": 3, "plan": ["Buy or grow a firm past 10 people", "Systems, capital and succession", "Teach what worked and what failed, with the books open"], "opens_when": "BCU holds accreditation covering doctorates"},
+  {"id": "EdD", "name": "Doctor of Teaching", "years": 3, "plan": ["Lead a classroom under a mentor", "Run a registered trial of a teaching method", "Open or repair a school"], "opens_when": "BCU holds accreditation covering doctorates"}]
+}

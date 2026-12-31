@@ -1,0 +1,8 @@
+{
+ "note": "Graduation gates for the entrepreneurship programs. All thresholds are proposed.",
+ "minimum_wage_usd_hour": 17.40, "minimum_wage_note": "California, from 1 January 2027. Update every January or set your own state's.",
+ "gates": {
+  "founders":  {"months": 3,  "owner_income_usd_month": 500, "customers": 5,  "top_customer_share": 0.50, "ownership": 0.51},
+  "bachelor":  {"months": 12, "owner_income_hours_month": 173.33, "customers": 10, "top_customer_share": 0.40, "ownership": 0.51}
+ }
+}

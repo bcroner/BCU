@@ -1,0 +1,41 @@
+{
+ "note": "Every stage from daycare to doctorate. Wages are BLS medians, May 2025. Everything marked assumed is a planning figure, not a quote.",
+ "sources": {
+  "preschool_wage": "https://www.bls.gov/ooh/Education-Training-and-Library/Preschool-teachers.htm",
+  "elementary_wage": "https://www.bls.gov/ooh/education-training-and-library/kindergarten-and-elementary-school-teachers.htm",
+  "high_school_wage": "https://www.bls.gov/ooh/Education-Training-and-Library/High-school-teachers.htm",
+  "postsecondary_wage": "https://www.bls.gov/ooh/education-training-and-library/Postsecondary-teachers.htm",
+  "college_prices": "https://www.insidehighered.com/node/223046",
+  "private_price": "https://www.nasfaa.org/news-item/40313/What_Students_Actually_Paid_to_Attend_College_in_2026-27",
+  "childcare_ratios": "https://mybrightwheel.com/licensing-requirements/california/california-childcare-center-licensing-requirements/"
+ },
+ "wages": {"preschool": 38140, "elementary": 63820, "high_school": 72040, "postsecondary": 85330},
+ "assumed": {"pay_above_median": 1.10, "benefits_and_payroll": 1.30, "facility_usd_sqft_year": 30, "admin_share": 0.15, "reserve_share": 0.05},
+ "stages": [
+  {"id": "infant",       "name": "Infants",            "ages": "0 to 18 months", "years": 1.5, "wage": "preschool",     "learners_per_staff": 4,  "legal_max": 4,  "coverage": 1.375, "sqft": 60,  "ai_usd": 0,   "materials_usd": 1200},
+  {"id": "toddler",      "name": "Toddlers",           "ages": "18 to 36 months","years": 1.5, "wage": "preschool",     "learners_per_staff": 6,  "legal_max": 6,  "coverage": 1.375, "sqft": 60,  "ai_usd": 0,   "materials_usd": 1200},
+  {"id": "preschool",    "name": "Preschool",          "ages": "3 to 5",         "years": 2,   "wage": "preschool",     "learners_per_staff": 10, "legal_max": 12, "coverage": 1.375, "sqft": 60,  "ai_usd": 0,   "materials_usd": 1200},
+  {"id": "k2",           "name": "Grades K to 2",      "ages": "5 to 8",         "years": 3,   "wage": "elementary",    "learners_per_staff": 14, "coverage": 1.0, "sqft": 80,  "ai_usd": 0,   "materials_usd": 700},
+  {"id": "g35",          "name": "Grades 3 to 5",      "ages": "8 to 11",        "years": 3,   "wage": "elementary",    "learners_per_staff": 16, "coverage": 1.0, "sqft": 80,  "ai_usd": 120, "materials_usd": 700},
+  {"id": "g68",          "name": "Grades 6 to 8",      "ages": "11 to 14",       "years": 3,   "wage": "high_school",   "learners_per_staff": 16, "coverage": 1.0, "sqft": 90,  "ai_usd": 240, "materials_usd": 800},
+  {"id": "g912",         "name": "Grades 9 to 12",     "ages": "14 to 18",       "years": 4,   "wage": "high_school",   "learners_per_staff": 16, "coverage": 1.0, "sqft": 100, "ai_usd": 360, "materials_usd": 900},
+  {"id": "bachelor",     "name": "Bachelor's",         "ages": "18 and up",      "years": 3,   "wage": "postsecondary", "learners_per_staff": 18, "coverage": 1.0, "sqft": 70,  "ai_usd": 600, "materials_usd": 900},
+  {"id": "master",       "name": "Master's",           "ages": "",               "years": 1,   "wage": "postsecondary", "learners_per_staff": 12, "coverage": 1.0, "sqft": 90,  "ai_usd": 900, "materials_usd": 1500},
+  {"id": "phd",          "name": "PhD",                "ages": "",               "years": 3,   "wage": "postsecondary", "learners_per_staff": 6,  "coverage": 1.0, "sqft": 150, "ai_usd": 1800,"materials_usd": 6000},
+  {"id": "professional", "name": "Professional doctorate", "ages": "",           "years": 4,   "wage": "postsecondary", "learners_per_staff": 5,  "coverage": 1.0, "sqft": 150, "ai_usd": 1200,"materials_usd": 5000}
+ ],
+ "benchmarks_2026_27": {"public_in_state_sticker": 12290, "public_out_of_state_sticker": 32730, "private_nonprofit_sticker": 46350, "public_in_state_net_first_time": 1920, "private_nonprofit_net_first_time": 17280, "years": 4},
+ "school_week_hours": {
+  "k2":   {"English": 8, "Mathematics": 5, "Science": 2, "History and civics": 2, "Arts and music": 2, "Physical education": 4, "Health": 1, "Making": 1, "Foreign language": 0, "Enterprise": 0},
+  "g35":  {"English": 7, "Mathematics": 5, "Science": 3, "History and civics": 3, "Arts and music": 2, "Physical education": 4, "Health": 1, "Making": 2, "Foreign language": 0, "Enterprise": 1},
+  "g68":  {"English": 5, "Mathematics": 5, "Science": 4, "History and civics": 4, "Arts and music": 2, "Physical education": 4, "Health": 1, "Making": 3, "Foreign language": 2, "Enterprise": 1},
+  "g912": {"English": 4, "Mathematics": 5, "Science": 5, "History and civics": 4, "Arts and music": 2, "Physical education": 3, "Health": 1, "Making": 3, "Foreign language": 3, "Enterprise": 3}
+ },
+ "school_required": {
+  "k2":   ["English", "Mathematics", "History and civics", "Science", "Arts and music", "Health", "Physical education"],
+  "g35":  ["English", "Mathematics", "History and civics", "Science", "Arts and music", "Health", "Physical education"],
+  "g68":  ["English", "History and civics", "Foreign language", "Physical education", "Science", "Mathematics", "Arts and music", "Making", "Enterprise"],
+  "g912": ["English", "History and civics", "Foreign language", "Physical education", "Science", "Mathematics", "Arts and music", "Making", "Enterprise"]
+ },
+ "pe_min_hours_week": 1.67
+}
