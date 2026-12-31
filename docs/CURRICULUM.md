@@ -49,19 +49,35 @@ Forty courses in nine 14-week terms. A 3-credit course is about 135 hours of wor
 
 Twelve shared courses cover writing, numbers, AI, evidence, logic, money, debate, early civilization, the American founding, health, making and leading. Full list: [CATALOG](CATALOG.md).
 
-## 4. The new sciences
+## 4. The new sciences and mathematics
 
-The subject is a set of ideas still being tested, so students learn to test them.
+**The new leads.** New Physics opens with atoms viewed as stars, New Chemistry with the premises of chronistry, and New Mathematics with NAND. All three start in the first term.
 
-**Every science course carries a label.** "Established" means tested and in wide use. "Research" means BCU's own work, not yet confirmed.
+**The old account is the rival.** Students learn it well, for two reasons: nobody can see what is new without knowing the old, and today's jobs and licenses still ask for it.
 
 | Year | New Physics and New Chemistry |
 |---|---|
-| 1 | Measure things well. Learn the premises: atoms viewed as stars, with only two properties, mass and age |
-| 2 | Work problems in the new model. Learn the standard account that chips, medicines and power plants are built on |
-| 3 | Register a prediction where the two disagree, run the test, publish it whichever way it goes |
+| 1 | The premises: atoms as stars, with only two properties, mass and age. Careful measurement from the first week |
+| 2 | Work problems in the new model, using the new mathematics. Study the rival account |
+| 3 | Finish the rival account. Register a prediction where the two disagree, run the test, publish it whichever way it goes |
 
-**Where the model stands today.** The published record in [BDECAD](https://github.com/bcroner/BDECAD) shows an average miss of 49 kJ/mol on 78 molecules predicted before they were looked up. The target was 23 or less, so it has not been met. The same record says those tests cannot tell the model's ladder apart from the ordinary periodic table. Students are shown this on the first day. A model with an open record of misses is a better thing to learn science on than one presented as finished.
+**Every course carries a label.** "Established" means tested and in wide use. "Research" means BCU's own work, not yet confirmed.
+
+**Where the physics model stands today.** The published record in [BDECAD](https://github.com/bcroner/BDECAD) shows an average miss of 49 kJ/mol on 78 molecules predicted before they were looked up. The target was 23 or less, so it has not been met. The same record says those tests cannot tell the model's ladder apart from the ordinary periodic table. Students are shown this on the first day, because closing that gap is the work they are joining.
+
+### New Mathematics
+
+One operation, NAND, builds everything. Numbers are fractions that are never reduced, zero comes in two kinds, 1 : 0 is an infinite number H, and in a sum the larger order wins. Start with the [first course](courses/NEW-MATH.md) or the calculator, `tools/newmath.py`.
+
+| Year | New | Beside it |
+|---|---|---|
+| 1 | NAND; unreduced fractions; infinity and infinitesimals | Algebra, calculus |
+| 2 | Complex words and the shift machine | Proof, calculus, 3SAT, linear algebra |
+| 3 | The theorem machine; which laws survive; open claims; senior test | Statistics |
+
+New Physics and New Chemistry students take the first three new mathematics courses too. Engineers take NAND and logic, and use ordinary arithmetic for anything people stand on.
+
+**In school [proposed].** Ordinary arithmetic first. Grades 6 to 8 build NOT, AND and OR from NAND with switches. Grades 9 to 12 build an adder and meet the two zeros.
 
 **What a result has to survive:**
 
@@ -70,7 +86,7 @@ The subject is a set of ideas still being tested, so students learn to test them
 3. Failures logged with the lesson learned.
 4. Repeated by people outside BCU before the label changes to "established".
 
-**New Mathematics** adds integer-only computing, relations with no equals sign, satisfiability (3SAT) and machine-checked proof to a normal mathematics core. A claimed fast solution to a famous hard problem is taught as a claim until a proof is checked.
+A claimed fast solution to a famous hard problem is taught as a claim until a proof is checked.
 
 **AI-Assisted Engineering** rests only on established science, because people stand on what engineers build.
 

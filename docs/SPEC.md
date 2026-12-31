@@ -6,6 +6,7 @@
 
 | Rule | Meaning |
 |---|---|
+| The new leads | New Physics, New Chemistry and New Mathematics open with the new ideas. The old account is taught as the rival they are tested against |
 | Price at cost **[proposed]** | The published price is what teaching costs, plus 5% reserve. The worksheet is public |
 | Mastery, not seat time **[proposed]** | A student moves on by showing the skill. Anyone may retake a test after more work |
 | Every claim is labeled **[proposed]** | Each course says whether its content is established, BCU's own research, contested, or practice |
@@ -107,14 +108,16 @@ Graduate plans are in [`data/graduate.json`](../data/graduate.json).
 1. **No BCU debt [proposed].** BCU does not lend to students or sell their debt.
 2. **Pay by the term, leave at any time.** The unused part comes back.
 3. **Work inside [proposed].** Paid campus jobs in kitchens, workshops and offices, at normal wages.
-4. **Graduates may give, never must [proposed].** BCU takes no share of a graduate's business or income.
+4. **Graduates may give, never must [proposed].** BCU takes no share of a graduate's business or income, and gifts are not tax-deductible.
 5. **PhD students are paid for teaching and research [proposed].** The cost above is what a sponsor or grant must cover.
 
 ## 7. Connections
 
 | Project | Use |
 |---|---|
-| [BDECAD](https://github.com/bcroner/BDECAD) | The model and its record of tests, for New Physics and New Chemistry |
+| [BDECAD](https://github.com/bcroner/BDECAD) | The atoms-as-stars model and its record of tests; the rules of the new mathematics |
+| [EverythingEquationApp](https://github.com/bcroner/EverythingEquationApp) | The NAND theorem table, in New Mathematics |
+| [getfactors](https://github.com/bcroner/getfactors) | The 3SAT method, in New Mathematics |
 | [RZNAI_AGI](https://github.com/bcroner/RZNAI_AGI) | Integer neural networks in New Mathematics |
 | [BriansRISCV](https://github.com/bcroner/BriansRISCV) | The core students put on a board in Engineering |
 | [BriansTrades](https://github.com/bcroner/BriansTrades) | Making and repair; a first business in a trailer |
@@ -123,12 +126,14 @@ Graduate plans are in [`data/graduate.json`](../data/graduate.json).
 
 ## 8. Decisions needed
 
-1. **Standard science beside the new science.** The New Physics and New Chemistry programs teach both, side by side, so students can test one against the other and still qualify for jobs and licenses **[proposed]**. Keep that?
-2. **First degree programs:** Entrepreneurship and AI-Assisted Engineering **[proposed]**?
-3. **Graduation gate:** 12 straight months of profit, paying the owner at least a full-time minimum wage **[proposed]**?
-4. **Nonprofit or company?** A nonprofit can receive gifts and tax exemption, with extra rules. Undecided.
-5. **First location.** Costs and law here assume California.
-6. **Religion:** taught as a subject, with no sponsored worship **[proposed]**?
+**Settled 31 December 2026:** the new physics, chemistry and mathematics lead, from the first term. BCU is a business, not a charity: nothing paid to it is a tax-deductible donation.
+
+**Working choices, to revisit with evidence:** Entrepreneurship and AI-Assisted Engineering as the first two degrees; a graduation gate of 12 straight months of profit.
+
+Still open:
+
+1. **First location.** Costs and law here assume California.
+2. **Religion:** taught as a subject, with no sponsored worship **[proposed]**?
 
 ## 9. Road to version 0.2
 

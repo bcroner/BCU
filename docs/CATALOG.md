@@ -37,19 +37,19 @@ Every course is 3 credits. The label says how sure anyone is of what it teaches:
 
 | Course | Term | Label | Needs (before or alongside) | By the end you can |
 |---|---|---|---|---|
-| **NPH101** Measuring the physical world | 1 | established | COR102 | Time, weigh and measure with stated uncertainty |
-| **NPH102** Motion and force | 2 | established | NPH101 | Predict where a thrown, dropped or sliding body ends up, then check |
-| **NPH103** Energy, heat and waves | 3 | established | NPH102 | Do an energy account of a house, an engine and a string |
-| **NPH104** Premises of the atoms-as-stars model | 3 | research | NPH101 | State each BCU premise in one sentence, and what would show it false |
-| **NPH105** Electricity, magnetism and light | 4 | established | NPH103, NMA103 | Build and measure a motor, a radio and a lens |
-| **NPH106** Mass and age: the two properties | 4 | research | NPH104 | Place a body on the age ladder and say what the model then expects |
-| **NPH107** Stars as measured | 5 | established | NPH103 | Read a star's temperature, brightness and mass from public data |
-| **NPH108** Fuel, core and burn rate | 5 | research | NPH106, NPH107 | Work through the fuel-and-core picture for several bodies |
-| **NPH109** The standard account of atoms | 6 | established | NPH105, NMA105 | Use the account that chips, medicine and power plants are built on |
+| **NPH101** Premises: atoms as stars | 1 | research | none | State each premise in one sentence, and what would show it false |
+| **NPH102** Measuring the physical world | 2 | established | COR102 | Time, weigh and measure with stated uncertainty |
+| **NPH103** Motion and force | 3 | established | NPH102 | Predict where a thrown, dropped or sliding body ends up, then check |
+| **NPH104** Mass and age: the two properties | 3 | research | NPH101 | Place a body on the age ladder and say what the model then expects |
+| **NPH105** Energy, heat and waves | 4 | established | NPH103 | Do an energy account of a house, an engine and a string |
+| **NPH106** Stars as measured | 4 | established | NPH103 | Read a star's temperature, brightness and mass from public data |
+| **NPH107** Fuel, core and burn rate | 5 | research | NPH104, NPH106 | Work through the fuel-and-core picture for several bodies |
+| **NPH108** Electricity, magnetism and light | 5 | established | NPH105, NMA105 | Build and measure a motor, a radio and a lens |
+| **NPH109** The old account of atoms, as the rival | 6 | established | NPH108, NMA108 | Use the account behind today's chips, medicine and power plants, and say where the new model differs |
 | **NPH110** Registering a prediction | 6 | research | NPH104, COR104 | Write down the rule, the test and the pass mark before seeing data |
-| **NPH111** Bodies in bond | 7 | research | NPH108 | Predict a bond by the model and by the standard account, side by side |
-| **NPH112** Laboratory: precision measurement | 7 | established | NPH109 | Repeat a published measurement within its stated error |
-| **NPH113** Scale: very small people, very large people | 8 | research | NPH108 | Carry one quantity across scales and list where the comparison breaks |
+| **NPH111** Bodies in bond | 7 | research | NPH107, NPH109 | Predict a bond by the new model and by its rival, side by side |
+| **NPH112** Laboratory: precision measurement | 7 | established | NPH108 | Repeat a published measurement within its stated error |
+| **NPH113** Scale: very small people, very large people | 8 | research | NPH107 | Carry one quantity across scales and list where the comparison breaks |
 | **NPH114** Failures and lessons | 9 | research | NPH110 | Write an honest entry for a prediction that failed, and what it taught |
 | **NPH115** Senior test, part 1 | 8 | research | NPH110, NPH112 | Register one new prediction that the two accounts disagree on |
 | **NPH116** Senior test, part 2 | 9 | research | NPH115 | Run it, publish the result either way, and defend it |
@@ -58,20 +58,20 @@ Every course is 3 credits. The label says how sure anyone is of what it teaches:
 
 | Course | Term | Label | Needs (before or alongside) | By the end you can |
 |---|---|---|---|---|
-| **NCH101** Matter and measurement | 1 | established | COR102 | Weigh, mix, separate and record without contaminating anything |
-| **NCH102** Laboratory safety | 2 | established | none | Read a safety sheet, plan for a spill, and refuse an unsafe job |
-| **NCH103** Reactions you can see | 3 | established | NCH101, NCH102 | Balance a reaction and predict the mass that comes out |
-| **NCH104** Premises of chronistry | 3 | research | NCH101 | State the mass-and-age premises and what would show each one false |
-| **NCH105** Materials: metals, glass, plastic, ceramic | 4 | established | NCH103 | Choose a material for a job and defend the choice with data |
-| **NCH106** Bonds as shared mass | 4 | research | NCH104 | Describe a bond in the model's terms and draw it from outside |
-| **NCH107** Heat and rate of reaction | 5 | established | NCH103, NMA103 | Measure a rate and predict it at another temperature |
-| **NCH108** The age ladder and reactivity | 5 | research | NCH106 | Rank a set of partners by the model before looking them up |
+| **NCH101** Premises of chronistry | 1 | research | none | State the mass-and-age premises and what would show each one false |
+| **NCH102** Measuring matter, and laboratory safety | 2 | established | COR102 | Weigh, mix and separate cleanly, plan for a spill, and refuse an unsafe job |
+| **NCH103** Reactions you can see | 3 | established | NCH102 | Balance a reaction and predict the mass that comes out |
+| **NCH104** Bonds as shared mass | 3 | research | NCH101 | Describe a bond in the model's terms and draw it from outside |
+| **NCH105** The age ladder and reactivity | 4 | research | NCH104 | Rank a set of partners by the model before looking them up |
+| **NCH106** Materials: metals, glass, plastic, ceramic | 4 | established | NCH103 | Choose a material for a job and defend the choice with data |
+| **NCH107** Heat and rate of reaction | 5 | established | NCH103, NMA105 | Measure a rate and predict it at another temperature |
+| **NCH108** Building a chemical language | 5 | research | NCH105, COR105, NMA101 | Write a rule set with no equals sign that a machine can run |
 | **NCH109** Carbon chemistry and living things | 6 | established | NCH107 | Name, draw and predict simple carbon compounds |
-| **NCH110** Building a chemical language | 6 | research | NCH108, COR105 | Write a rule set with no equals sign that a machine can run |
-| **NCH111** Analysis: what is in this sample? | 7 | established | NCH109 | Identify an unknown by two independent methods |
-| **NCH112** Computational chronistry | 7 | research | NCH110 | Run the BDECAD engine and compare its miss with a simple baseline |
+| **NCH110** Analysis: what is in this sample? | 6 | established | NCH109 | Identify an unknown by two independent methods |
+| **NCH111** Computational chronistry | 7 | research | NCH108 | Run the BDECAD engine and compare its miss with a simple baseline |
+| **NCH112** The old account of bonds, as the rival | 7 | established | NCH109, NCH110 | Use the account today's industry runs on, and say where the new model differs |
 | **NCH113** Food and flavor chemistry | 8 | established | NCH109 | Design, cook and blind-test a recipe from a flavor prediction |
-| **NCH114** Protein shape as a search problem | 9 | research | NCH112 | Set up a small folding case and score it against a measured shape |
+| **NCH114** Protein shape as a search problem | 9 | research | NCH111 | Set up a small folding case and score it against a measured shape |
 | **NCH115** Senior test, part 1 | 8 | research | NCH111, NCH112 | Register one prediction on compounds nobody in the class has looked up |
 | **NCH116** Senior test, part 2 | 9 | research | NCH115 | Run it, publish the result either way, and defend it |
 
@@ -79,21 +79,21 @@ Every course is 3 credits. The label says how sure anyone is of what it teaches:
 
 | Course | Term | Label | Needs (before or alongside) | By the end you can |
 |---|---|---|---|---|
-| **NMA101** Counting, algebra and functions | 1 | established | none | Model a real quantity and say where the model stops working |
-| **NMA102** Proof | 2 | established | NMA101 | Write a proof another student can check line by line |
-| **NMA103** Calculus 1 | 3 | established | NMA101 | Find rates and best values, and check by computer |
-| **NMA104** Linear algebra | 3 | established | NMA102 | Solve large systems and explain what the answer means |
-| **NMA105** Calculus 2 | 4 | established | NMA103 | Add up changing quantities in one and several dimensions |
-| **NMA106** Integer mathematics | 4 | established | NMA102 | Do exact arithmetic with no rounding, by hand and by machine |
-| **NMA107** Probability and statistics | 5 | established | NMA105 | Say how surprising a result is, honestly |
-| **NMA108** Relations without an equals sign | 5 | research | NMA102 | Restate three known results as ordered or one-way relations |
-| **NMA109** Logic and satisfiability (3SAT) | 6 | established | NMA101, COR105 | Turn a real puzzle into clauses and solve it |
-| **NMA110** Algorithms and their cost | 6 | established | NMA109 | Measure and prove how work grows with size |
-| **NMA111** Integer neural networks | 7 | research | NMA104, NMA106 | Train a small integer-only network and compare it with a standard one |
-| **NMA112** Hard problems and open claims | 7 | research | NMA110 | Test a claimed fast 3SAT method and find what a proof still needs |
-| **NMA113** Numerical methods | 8 | established | NMA104, NMA105 | Get a trustworthy number and a bound on its error |
-| **NMA114** Machine-checked proof | 9 | established | NMA102, NMA109 | Get a proof assistant to accept a theorem |
-| **NMA115** Senior test, part 1 | 8 | research | NMA110 | Choose an open question and state exactly what would settle it |
+| **NMA101** Everything from NAND | 1 | established | none | Build NOT, AND, OR and an adder from one operation, on paper and on a breadboard |
+| **NMA102** Fractions never reduced, and two zeros | 2 | research | NMA101 | Compute in one's complement, and tell the same word from the same value |
+| **NMA103** Algebra and functions | 3 | established | none | Model a real quantity and say where the model stops working |
+| **NMA104** Infinity and infinitesimals as numbers | 3 | research | NMA102 | Add, multiply and divide with H and e, and carry a problem through 1/0 |
+| **NMA105** Calculus 1 | 4 | established | NMA103 | Find rates and best values, and check by computer |
+| **NMA106** Proof | 4 | established | NMA101, NMA103 | Write a proof a classmate can check line by line and a machine will accept |
+| **NMA107** Complex words and the shift machine | 5 | research | NMA104 | Run a program of shifts by hand and predict every success and FAIL |
+| **NMA108** Calculus 2 | 5 | established | NMA105 | Add up changing quantities in one and several dimensions |
+| **NMA109** Logic, satisfiability (3SAT) and cost | 6 | established | NMA101, COR105 | Turn a puzzle into clauses, solve it, and measure how the work grows |
+| **NMA110** Linear algebra | 6 | established | NMA106 | Solve large systems, and count the multiplications in a matrix product |
+| **NMA111** The theorem machine | 7 | research | NMA109 | Turn a statement into NAND cells and prove it by showing its opposite is impossible |
+| **NMA112** Probability and statistics | 7 | established | NMA108 | Say how surprising a result is, honestly |
+| **NMA113** Laws kept and laws broken | 8 | research | NMA106, NMA107 | Say which familiar laws the new numbers keep, with a proof or a counterexample |
+| **NMA114** Open claims | 9 | research | NMA109, NMA110 | Test a claimed fast 3SAT method and an integer neural network, and say what a proof still needs |
+| **NMA115** Senior test, part 1 | 8 | research | NMA111 | Choose an open question in the new mathematics and state what would settle it |
 | **NMA116** Senior test, part 2 | 9 | research | NMA115 | Publish a proof, a counterexample, or an honest partial result |
 
 ## AIE: AI-Assisted Engineering
@@ -102,17 +102,17 @@ Every course is 3 credits. The label says how sure anyone is of what it teaches:
 |---|---|---|---|---|
 | **AIE101** Drawing and making | 1 | practice | none | Go from sketch to CAD to a part that fits |
 | **AIE102** Programming with an AI partner | 2 | practice | COR103 | Ship a small tested program and explain every line |
-| **AIE103** Statics and strength | 3 | established | AIE101, NMA101 | Size a beam and break one to check |
-| **AIE104** Circuits and power | 3 | established | NMA101 | Build a power supply that is safe to touch |
+| **AIE103** Statics and strength | 3 | established | AIE101, NMA103 | Size a beam and break one to check |
+| **AIE104** Circuits and power | 3 | established | NMA103 | Build a power supply that is safe to touch |
 | **AIE105** Materials and manufacturing | 4 | established | AIE103 | Pick a process and price a part at 1, 100 and 10,000 |
 | **AIE106** Embedded systems and sensors | 4 | established | AIE102, AIE104 | Make a device that senses, decides and fails safe |
 | **AIE107** Checking what the machine made | 5 | practice | AIE102, AIE103 | Find the planted errors in ten AI-made designs |
-| **AIE108** Heat and fluids | 5 | established | AIE103, NMA103 | Cool a computer and size a pump |
+| **AIE108** Heat and fluids | 5 | established | AIE103, NMA105 | Cool a computer and size a pump |
 | **AIE109** Robotics | 6 | established | AIE106 | Make an arm pick and place, with an independent stop |
 | **AIE110** Verified design | 6 | established | AIE107, NMA109 | Write the rules a design must meet and prove it meets them |
 | **AIE111** Chips from the open instruction set up | 7 | established | AIE104, AIE106 | Put a small RISC-V core on a test board |
 | **AIE112** Safety, codes and liability | 7 | established | AIE103 | Find the codes that govern a product and who signs for it |
-| **AIE113** Reliability and testing | 8 | established | AIE105, NMA107 | Plan a test that could embarrass you, then run it |
+| **AIE113** Reliability and testing | 8 | established | AIE105, NMA112 | Plan a test that could embarrass you, then run it |
 | **AIE114** Cost and supply | 9 | practice | AIE105 | Take 30% out of a product's cost without hiding it from the buyer |
 | **AIE115** Senior build, part 1 | 8 | practice | AIE109, AIE112 | Design something a named customer has asked for |
 | **AIE116** Senior build, part 2 | 9 | practice | AIE115 | Deliver it, tested, with its failures written down |

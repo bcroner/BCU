@@ -33,5 +33,5 @@ California, researched December 2026. **This is research, not legal advice, and 
 - Teacher pay, overtime and contractor rules.
 - Whether tuition paid in [NOMGR](https://github.com/bcroner/NOMGR) credits counts as a charge. Assume it does.
 - Student privacy law, and data held by AI services about children.
-- Nonprofit status, and the race-reporting rules that come with it.
+- What kind of company to form. BCU is a business, not a tax-exempt charity.
 - Rules on students working in or for a school.

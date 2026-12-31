@@ -2,7 +2,7 @@
 """Run with: python3 -m unittest discover tests"""
 import copy, os, re, sys, unittest
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."); sys.path.insert(0, os.path.join(ROOT, "tools"))
-import catalog, fair, graduate, houses, tier, tuition
+import catalog, fair, graduate, houses, newmath, tier, tuition
 from common import load
 
 class Catalog(unittest.TestCase):
@@ -32,6 +32,40 @@ class Catalog(unittest.TestCase):
     def test_page_is_current(self):
         with open(os.path.join(ROOT, "docs", "CATALOG.md"), encoding="utf-8") as f:
             self.assertEqual(f.read(), catalog.markdown(self.d))
+
+    def test_the_new_leads(self):
+        for p in ("NPH", "NCH", "NMA"):
+            first = [c["code"] for c in catalog.plan(self.d, p)[1][0]]; self.assertIn(p + "101", first)
+            if p != "NMA":
+                self.assertIn(p + "102", first)   # measuring starts the same term
+                self.assertLessEqual({"NMA101", "NMA102", "NMA104"}, {c["code"] for r, _ in catalog.plan(self.d, p).values() for c in r})
+                self.assertEqual(next(c for c in self.d["courses"] if c["code"] == p + "101")["status"], "research")
+
+class NewMath(unittest.TestCase):
+    def test_hand_worked_from_the_v15_rules(self):
+        for q, a in {"3H + 2H": "5H", "H + 3": "H", "3 + e": "3", "e + e^2": "e", "1/2H + 1/3H": "(5/6)H", "1/2 - 1/2": "0", "H^2 + H^2": "2H^2",
+                     "1/2H x 1/3e": "1/6", "H x H": "H^2", "1 : 2H": "(1/2)e", "1 : 1/2H": "2e", "1 : 0": "H", "1 : -0": "-H", "1/5 + 1/5": "10/25"}.items():
+            self.assertEqual(str(newmath.calc(q)), a, q)
+    def test_fail(self):
+        for q in ("H^4 x H", "9223372036854775807 + 1", "1/4294967296 + 1/4294967296"):
+            with self.assertRaises(newmath.Fail): newmath.calc(q)
+    def test_nand_adder_every_8_bit_pair(self):
+        for a in range(-127, 128):
+            for b in range(-127, 128):
+                if abs(a + b) <= 127: self.assertEqual(newmath.number(newmath.Gates().add(newmath.bits(a, 8), newmath.bits(b, 8))), a + b)
+    def test_grouping_matters(self):
+        H, m, t = newmath.parse("H"), newmath.parse("-H"), newmath.parse("3"); add = newmath.add
+        self.assertEqual((str(add(add(H, m), t)), str(add(H, add(m, t)))), ("3", "0"))
+    def test_laws_match_the_course_table(self):
+        self.assertEqual([(v is None, w is None) for _, v, w in newmath.laws()],
+                         [(1, 1), (1, 1), (0, 0), (1, 1), (1, 0), (1, 1), (0, 0), (0, 0)])
+        self.assertEqual(len(newmath.sample()), 26)
+        for a in newmath.sample():
+            if a.x:
+                self.assertEqual(newmath.mul(a, newmath.recip(a)).value(), (1, 0)); self.assertEqual(newmath.recip(newmath.recip(a)).word(), a.word())
+    def test_proof_needs_every_case(self):
+        n = lambda a, b: 1 - (a & b)
+        self.assertTrue(newmath.is_theorem(lambda a, b: n(n(a, a), n(b, b)) == (a | b), 2)); self.assertFalse(newmath.is_theorem(lambda a, b: a == b, 2))
 
 class Stages(unittest.TestCase):
     def setUp(self): self.d = load("stages.json")
